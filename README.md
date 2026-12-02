@@ -1,9 +1,8 @@
 <!-- Header -->
 <h1 align="center">Hey, I'm Youness 👋</h1>
-<h3 align="center">Full Stack Developer · Morocco</h3>
+<h3 align="center">Full Stack Developer</h3>
 
 <p align="center">
-  <a href="https://www.amzil.dev">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/yoamzil">💼 LinkedIn</a> ·
   <a href="https://x.com/youness__amzil">𝕏 Twitter</a> ·
   <a href="mailto:amzilyouness@gmail.com">✉️ Email</a>
@@ -15,7 +14,7 @@ I'm a Full Stack Developer specializing in **React**, **Next.js**, and **TypeScr
 Studied at 1337 Coding School (42 Network) and ALX Africa. I build fast,
 accessible web apps and love tackling complex engineering problems.
 
-Currently open to new opportunities. Check out [my portfolio](https://www.amzil.dev).
+Currently open to new opportunities.
 
 ---
 
@@ -39,16 +38,7 @@ Currently open to new opportunities. Check out [my portfolio](https://www.amzil.
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
----
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yoamzil&show_icons=true&theme=default&hide_border=true" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yoamzil&hide_border=true" height="150" />
-</p>
-
----
 
 ### ✨ Beyond the code
 
@@ -57,5 +47,3 @@ Currently open to new opportunities. Check out [my portfolio](https://www.amzil.
 📺 TV shows, films and tech talks
 
 ---
-
-[![StandWithPalestine](https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/StandWithPalestine.svg)](https://techforpalestine.org/learn-more)
